@@ -1,0 +1,27 @@
+#bv-voyage-quest{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;color:#153746;line-height:1.65;max-width:1120px;margin:0 auto;word-break:keep-all;overflow-wrap:anywhere}
+#bv-voyage-quest *{box-sizing:border-box}
+#bv-voyage-quest a{color:#126c78;text-decoration:none}
+#bv-voyage-quest .vq-cover{width:100%;height:auto;display:block;border-radius:18px;object-fit:cover;margin:0 auto 14px}
+#bv-voyage-quest .vq-hero,#bv-voyage-quest .vq-section{background:#f6fbfa;border:1px solid #dce9e8;border-radius:16px;padding:clamp(15px,3vw,24px);margin:14px 0}
+#bv-voyage-quest h2,#bv-voyage-quest h3{color:#183a48;font-weight:850;letter-spacing:-.035em;line-height:1.3;margin:0 0 10px}
+#bv-voyage-quest h2{font-size:clamp(22px,4.2vw,32px)}#bv-voyage-quest h3{font-size:21px}
+#bv-voyage-quest p{margin:8px 0;font-size:15px;color:#415d6a}
+#bv-voyage-quest .vq-pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}
+#bv-voyage-quest .vq-pill{display:inline-flex;justify-content:center;align-items:center;border:1px solid #cbdedf;border-radius:999px;padding:10px 17px;background:linear-gradient(#fff,#eef7f6);color:#164b55;font-size:14px;font-weight:800;text-align:center;min-height:44px;box-shadow:0 2px 0 #c7dbd9;max-width:100%}
+#bv-voyage-quest .vq-primary{background:linear-gradient(135deg,#168e96,#086674);color:#fff;border-color:#08747c;box-shadow:0 2px 0 #064c57}
+#bv-voyage-quest .vq-ad{margin:32px 0;padding:8px 0 18px;text-align:center;min-height:100px;overflow:hidden}
+#bv-voyage-quest .vq-adlabel{font-size:10px;letter-spacing:.10em;color:#6d7d84;margin-bottom:8px}
+#bv-voyage-quest #voyage-quest{margin:32px 0;scroll-margin-top:12px;overflow:hidden;border:1px solid #cbdfe1;border-radius:17px;background:#f2f7f7}
+#bv-voyage-quest .vq-framehead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;background:#0c3945;color:#fff;padding:12px 15px;font-size:14px}
+#bv-voyage-quest .vq-framehead a{color:#b7eee4;font-size:13px;font-weight:750}
+#bv-voyage-quest #vq-frame{display:block;width:100%;height:2000px;min-height:420px;max-width:100%;border:0;background:#f2f7f7;overflow:auto}
+#bv-voyage-quest #vq-load{padding:12px;margin:0;font-size:13px}
+#bv-voyage-quest #vq-load[hidden]{display:none!important}
+#bv-voyage-quest .vq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0 0}
+#bv-voyage-quest .vq-card{border:1px solid #d2e4e5;background:white;border-radius:13px;padding:13px;display:block;color:#1b555f;font-weight:800;line-height:1.4;min-width:0}
+#bv-voyage-quest .vq-card small{font-weight:500;color:#607985;font-size:12px;display:block;margin-top:4px}
+#bv-voyage-quest table{width:100%;border-collapse:collapse;background:#fff;font-size:13px;margin:12px 0;table-layout:auto}
+#bv-voyage-quest th,#bv-voyage-quest td{padding:8px;border:1px solid #dce7e8;text-align:left}#bv-voyage-quest th{background:#e6f3f1;color:#183a48}
+#bv-voyage-quest details{border-bottom:1px solid #dce7e8;padding:9px 0}#bv-voyage-quest summary{cursor:pointer;font-weight:750}
+#bv-voyage-quest .vq-source{font-size:12px;color:#586e75}
+@media(max-width:480px){#bv-voyage-quest .vq-pills{gap:6px}#bv-voyage-quest .vq-pill{font-size:12px;padding:9px 12px;flex:1 1 auto}#bv-voyage-quest .vq-section,#bv-voyage-quest .vq-hero{padding:14px}#bv-voyage-quest h3{font-size:19px}#bv-voyage-quest .vq-card{font-size:13px;padding:10px}#bv-voyage-quest .vq-framehead{font-size:12px;padding:10px}#bv-voyage-quest .vq-ad{margin:28px 0}}
